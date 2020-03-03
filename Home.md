@@ -23,7 +23,16 @@ Javascript(Node.js)
 # Step 1:  
 Installing MongoDB and Mongoose
 
-#Step 2:  
+# Step 2:  
 Run MongoDB locally  
 C:\>"C:\Program Files\MongoDB\Server\4.2\bin\mongod.exe"  
 exit -> cntrl+c
+
+# Step 3:
+Create local directory  
+run: npm init --yes  
+--> creates local json file and such
+
+# step 4:  
+Install mongoDB in the dir  
+npm install mongoose --save
