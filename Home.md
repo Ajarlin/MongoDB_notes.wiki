@@ -34,5 +34,5 @@ run: npm init --yes
 --> creates local json file and such
 
 # step 4:  
-Install mongoDB in the dir  
+Install mongoose in the dir with save to show dependencies    
 npm install mongoose --save
