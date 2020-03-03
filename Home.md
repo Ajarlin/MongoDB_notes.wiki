@@ -36,3 +36,6 @@ run: npm init --yes
 # step 4:  
 Install mongoose in the dir with save to show dependencies    
 npm install mongoose --save
+
+# Things to know  
+In mongoDb we can have n databases and with mongoose we can tell what database to connect to.
