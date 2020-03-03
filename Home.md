@@ -22,3 +22,8 @@ Javascript(Node.js)
 
 # Step 1:  
 Installing MongoDB and Mongoose
+
+#Step 2:  
+Run MongoDB locally  
+C:\>"C:\Program Files\MongoDB\Server\4.2\bin\mongod.exe"  
+exit -> cntrl+c
