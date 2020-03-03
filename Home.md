@@ -1,0 +1,24 @@
+Welcome to the MongoDB_notes wiki!
+
+# What is MongoDB  
+-NoSQL Database
+-Use it anytime you want to store data and persist it in your app
+-'M' in Mongo is the Mean
+
+Model
+
+Client(Browser)  
+|  
+|    
+Server(Node) -> Mongoose  
+|  
+|  
+MongoDB
+
+What we are doing  
+CRUD: Create, Read, Update, Delete  
+Javascript(Node.js)
+
+
+# Step 1:  
+Installing MongoDB and Mongoose
