@@ -40,5 +40,3 @@ npm install mongoose --save
 # Things to know  
 In mongoDb we can have n databases and with mongoose we can tell what database to connect to.
   
-# Run Mongodb  
-node test\connection.js
