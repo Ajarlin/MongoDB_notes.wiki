@@ -8,11 +8,11 @@ Welcome to the MongoDB_notes wiki!
 Model
 
 Client(Browser)  
-|  
-|    
+   |  
+   |    
 Server(Node) -> Mongoose  
-|  
-|  
+   |  
+   |  
 MongoDB
 
 What we are doing  
